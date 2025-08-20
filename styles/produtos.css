@@ -1,0 +1,24 @@
+.apresentacao{
+    display: flex;
+    flex-direction: column;
+}
+
+.apresentacao__produtos{
+    display: flex;
+    justify-content: center;
+
+}
+
+.produto{
+    padding: 10px;
+}
+.apresentacao__produtos2{
+    display: flex;
+    justify-content: center;
+
+}
+
+.produto__descricao{
+    text-align: center;
+    font-weight: 600;
+}

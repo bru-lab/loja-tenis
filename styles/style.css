@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+    box-sizing: border-box;
+    background-color: #a5d734;
+}
+
+.cabecalho{
+    width: 100%;
+    background-color: #1b2328;
+    
+}
+
+.cabecalho__menu{
+    margin: 20px;
+    display: flex;
+    justify-content: space-around;
+    
+}
+
+.menu__item{
+    color: #E4DFDA;
+    font-family: 'Montserrat', sans-serif;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.menu__item:hover{
+    color: #fff;
+    font-size: px;
+    
+}
+
+.apresentacao{
+    margin-top: 10%;
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    
+}
+
+.apresentacao__barra__pesquisa{
+    display: flex;
+    gap: 5px;
+    margin-bottom: 20px;
+}
+
+.apresentacao__botao{
+    font-size: 20px;
+    font-family: 'Montserrat', sans-serif;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: #1b2328;
+    color: #E4DFDA;
+    font-weight: 600;
+}
+
+#entrada{
+    width: 400px;
+    padding: 10px;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    
+}
+
+.apresentacao__conteudo__titulo{
+    margin-top: 10px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 46px;
+    color: #fff;
+}
+
+
+
+.apresentacao__conteudo__texto{
+    font-family: 'Roboto', sans-serif;
+    font-size: 36px;
+    color: #fff;
+}
+
+.apresentacao__conteudo{
+    width: 700px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+    
+}
+
+.imagem__background{
+    width: 800px;
+}
+
+
